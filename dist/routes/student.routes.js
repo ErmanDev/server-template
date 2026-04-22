@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.studentRouter = void 0;
+const express_1 = require("express");
+const student_controller_1 = require("../controllers/student.controller");
+const studentRouter = (0, express_1.Router)();
+exports.studentRouter = studentRouter;
+studentRouter.post("/", student_controller_1.createStudent);
+studentRouter.get("/", student_controller_1.getStudents);
+studentRouter.get("/:id", student_controller_1.getStudentById);
+studentRouter.put("/:id", student_controller_1.updateStudent);
+studentRouter.delete("/:id", student_controller_1.deleteStudent);

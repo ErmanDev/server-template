@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.classRoomRouter = void 0;
+const express_1 = require("express");
+const class_controller_1 = require("../controllers/class.controller");
+const classRoomRouter = (0, express_1.Router)();
+exports.classRoomRouter = classRoomRouter;
+classRoomRouter.post("/", class_controller_1.createClassRoom);
+classRoomRouter.get("/", class_controller_1.getClassRooms);
+classRoomRouter.get("/:id", class_controller_1.getClassRoomById);
+classRoomRouter.put("/:id", class_controller_1.updateClassRoom);
+classRoomRouter.delete("/:id", class_controller_1.deleteClassRoom);
